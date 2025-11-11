@@ -1,0 +1,78 @@
+body{
+    background-color: whitesmoke;
+}
+.header{
+    background-image: url(headerbg.png);
+    height: 100vh;
+    color: white;
+    text-align: center; 
+    margin-bottom: 5%;
+    background-color: rgba(0,0,0,0.6);
+}
+.header h1{
+    padding-top: 25%;
+    border-bottom: 2px solid rgb(140, 192, 194);
+    width: 25%;
+    margin: auto;
+}
+.header button{
+    background-color: transparent;
+    border: 2px solid rgb(140, 192, 194);
+    color: white;
+}
+.about{
+    text-align: center;
+    margin-bottom: 5%;
+}
+.features{
+    background-color: white;
+    text-align: center;
+}
+.feature{
+    display: inline-block;
+    width: 255px;
+    margin: 0 30px;
+    vertical-align: top;
+}
+.PRO{
+    text-align: center;
+}
+.items{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 15px;
+    margin: 50px 120px;
+}
+.items img{
+    width: 100%;
+    height: auto;
+}
+.forms{
+     background-image: url(contactbg.png);
+     background-size: cover;
+     position: relative;
+     height: 650px;
+     padding: 50px 0;
+     background-color: rgba(0, 0, 0,0.6);
+}
+.forms{
+    text-align: center;
+    color: white;
+    margin-top: 100px;
+}
+.form input,
+.form textarea {
+    width: 50%; 
+    margin-bottom: 10px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background: transparent;
+}
+.submit button{
+    background-color: transparent;
+    border: solid 2px lightblue;
+    width: 5%;
+    color: white;
+    margin-left: 10%;
+}
